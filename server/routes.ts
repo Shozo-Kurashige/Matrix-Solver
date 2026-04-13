@@ -4,8 +4,7 @@ import { storage } from "./storage";
 import { api } from "@shared/routes"; // ※環境に合わせてパス確認してください
 import { z } from "zod";
 
-// ★★★ ここにあなたのキー（AIza...）を直接貼り付けてください！ ★★★
-const MY_API_KEY = "AIzaSyDe0Z82Cd32On4R6YjBD-8N7yJPRLIOXNk";
+const MY_API_KEY = process.env.GEMINI_API_KEY || "";
 
 // ■ ペルソナ定義（ここが今回の肝です！）
 const PERSONAS: Record<string, { name: string; role_instruction: string; criteria_instruction: string }> = {
